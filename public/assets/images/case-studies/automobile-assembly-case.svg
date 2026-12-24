@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="title desc">
+  <title id="title">Connected vehicle assembly use case</title>
+  <desc id="desc">A finished vehicle beside assembly equipment in a connected factory.</desc>
+  <defs>
+    <linearGradient id="factory" x2="0" y2="1">
+      <stop stop-color="#e9f1f5"/>
+      <stop offset="1" stop-color="#b9cbd5"/>
+    </linearGradient>
+    <linearGradient id="vehicle" x2="0" y2="1">
+      <stop stop-color="#36536c"/>
+      <stop offset="1" stop-color="#10263d"/>
+    </linearGradient>
+    <linearGradient id="teal" x2="1" y2="1">
+      <stop stop-color="#00d2b4"/>
+      <stop offset="1" stop-color="#0877ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="700" rx="32" fill="url(#factory)"/>
+  <path d="M0 0h1000v106H0z" fill="#d8e5eb"/>
+  <path d="M65 42h220v170H65zM380 42h220v170H380zM695 42h240v170H695z" fill="#a8d0dd" stroke="#f8fbfc" stroke-width="12"/>
+  <path d="M0 458h1000v242H0z" fill="#17334d"/>
+  <path d="M0 520h1000" stroke="#00d2b4" stroke-width="6" stroke-dasharray="24 20" opacity=".75"/>
+  <g fill="none" stroke="#0877ff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 198v104l85 44 43 103"/>
+    <path d="M881 202v94l-70 47-36 104"/>
+  </g>
+  <g fill="#00d2b4">
+    <circle cx="232" cy="451" r="13"/>
+    <circle cx="766" cy="451" r="13"/>
+  </g>
+  <g transform="translate(205 310)">
+    <path d="m38 113 69-78q21-24 54-24h191q27 0 48 22l76 80 53 17q25 8 30 33l7 42H9l6-61q3-23 23-31z" fill="url(#vehicle)" stroke="#d7e5eb" stroke-width="7"/>
+    <path d="m169 27-66 78h156V30h-55q-20 0-35  -3zm121 3v75h161l-55-61q-16-14-38-14z" fill="#9dc4d3"/>
+    <path d="M105 110h379" stroke="#00d2b4" stroke-width="6"/>
+    <circle cx="127" cy="245" r="42" fill="#07152c" stroke="#b6c8d2" stroke-width="10"/>
+    <circle cx="420" cy="245" r="42" fill="#07152c" stroke="#b6c8d2" stroke-width="10"/>
+    <circle cx="127" cy="245" r="14" fill="#00d2b4"/>
+    <circle cx="420" cy="245" r="14" fill="#00d2b4"/>
+    <path d="M25 168h55m402 0h55" stroke="#e9f8fb" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <rect x="720" y="245" width="175" height="105" rx="18" fill="#07152c"/>
+  <path d="M750 320v-24l20-20 21 15 28-36 29 18 23-25" fill="none" stroke="url(#teal)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="750" cy="320" r="6" fill="#00d2b4"/>
+  <circle cx="871" cy="248" r="6" fill="#00d2b4"/>
+</svg>
